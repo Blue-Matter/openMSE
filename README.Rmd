@@ -5,7 +5,6 @@ output: github_document
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
 ```{r, include = FALSE}
-library(badger)
 knitr::opts_chunk$set(
   collapse = TRUE,
   comment = "#>",
@@ -18,45 +17,49 @@ knitr::opts_chunk$set(
 
 <!-- badges: start -->
 [![CRAN status](https://www.r-pkg.org/badges/version/openMSE)](https://CRAN.R-project.org/package=openMSE)
-[![R build status](https://github.com/Blue-Matter/openMSE/workflows/R-CMD-check/badge.svg)](https://github.com/Blue-Matter/openMSE/actions)
-`r badge_devel("blue-matter/openMSE", "blue")`
-
 [![R-CMD-check](https://github.com/Blue-Matter/openMSE/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/Blue-Matter/openMSE/actions/workflows/R-CMD-check.yaml)
 <!-- badges: end -->
 
-openMSE is an umbrella R package for building operating models, analyzing fishery data, and conducting Management Strategy Evaluation (MSE) for a wide range of fisheries.
+`openMSE` is an umbrella R package for building operating models, analyzing fishery data, and conducting management strategy evaluation (MSE) for a wide range of fisheries. Installing `openMSE` installs the core packages of the [openMSE](https://openMSE.com) collection, and `library(openMSE)` attaches them in a single step.
 
-Installing the openMSE package and loading with `library("openMSE")` will load the following core packages:
+## openMSE 2.0
 
-[MSEtool](https://MSEtool.openMSE.com) - the Management Strategy Evaluation toolkit is the core package in the openMSE collection. It contains the core functions for constructing operating models, simulating fishery dynamics, and evaluating the effectiveness of alternative management strategies using closed-loop simulation testing.
+`openMSE` 2.0 is a major release built on `MSEtool` 4.0 and `DLMtool` 7.0. `MSEtool` 4.0 introduces a modular operating model structure, with stock, fleet, observation, and implementation components defined as independent objects, and a closed-loop MSE workflow based on `om`, `hist`, and `mse` objects. The [technical documentation](https://docs.openMSE.com) covers this workflow with worked examples.
 
-[DLMtool](https://DLMtool.openMSE.com)  - the Data-Limited Methods toolkit is a collection of data-limited management procedures that can be evaluated using MSE. DLMtool requires the MSEtool package as a dependency, and all MSEtool functions will be available when DLMtool is loaded into an R session.
+Functions in `openMSE` that work only with `Hist` and `MSE` objects are deprecated. See [NEWS](https://openmse.openmse.com/news/) for details.
 
-[SAMtool](https://SAMtool.openMSE.com)  - the Stock Assessment Methods toolkit is a collection of assessment methods and management procedures that have been developed for more data-intensive applications. This package includes the Rapid Conditioning Model for conditioning operating models in data-moderate and data-rich fisheries. SAMtool requires the MSEtool package as a dependency, and all MSEtool functions will be available when SAMtool is loaded into an R session.
+## Core packages
 
-You can learn more about the openMSE packages at the [openMSE documentation site](https://openMSE.com).
+- [MSEtool](https://msetool.openmse.com): the Management Strategy Evaluation toolkit. Contains the functions for constructing operating models, simulating fishery dynamics, and evaluating management procedures using closed-loop simulation.
+- [DLMtool](https://dlmtool.openmse.com): the Data-Limited Methods toolkit. A collection of data-limited management procedures that can be evaluated using MSE.
+- [SAMtool](https://samtool.openmse.com): the Stock Assessment Methods toolkit. A collection of assessment models and assessment-based management procedures for data-moderate and data-rich fisheries, including the Rapid Conditioning Model for conditioning operating models.
 
 ## Installation
 
-You can install the released version of openMSE from [CRAN](https://CRAN.R-project.org) with:
+Install the released version from [CRAN](https://CRAN.R-project.org):
 
-``` r
+```r
 install.packages("openMSE")
 ```
 
-And the development version from [GitHub](https://github.com/) with:
+Or the development version from GitHub:
 
-``` r
-# install.packages("devtools")
-devtools::install_github("Blue-Matter/openMSE")
+```r
+# install.packages("pak")
+pak::pak("Blue-Matter/openMSE")
 ```
-## Example
 
-The `demo` function runs an example MSE using three data-limited management procedures from `DLMtool` and one stock assessment model from `SAMtool`, and demonstrates some example plotting output:
+## Usage
 
-```{r example, message=FALSE}
+```{r, eval = FALSE}
 library(openMSE)
-demo()
 ```
 
+`library(openMSE)` attaches `MSEtool`, `DLMtool`, and `SAMtool`, and reports any functions that mask functions in other attached packages. Hide the startup message with `options(openMSE.quiet = TRUE)`.
 
+## Documentation
+
+- **[openMSE.com](https://openMSE.com)**: general information about the openMSE framework
+- **[docs.openMSE.com](https://docs.openMSE.com)**: technical manual with worked examples covering operating model construction, simulation, and MSE analysis
+- **[openmse.openmse.com](https://openmse.openmse.com)**: `openMSE` package website, including quick-reference cheatsheets
+- Function references for [MSEtool](https://msetool.openmse.com), [DLMtool](https://dlmtool.openmse.com), and [SAMtool](https://samtool.openmse.com)
