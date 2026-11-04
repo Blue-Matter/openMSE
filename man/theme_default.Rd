@@ -24,6 +24,9 @@ theme_default(
 A simple theme for ggplot2 that loosely resembles nicely themed plots from
 base graphics.
 }
+\details{
+This function is deprecated.
+}
 \examples{
 p <- ggplot2::ggplot(mtcars) +
   ggplot2::geom_point(ggplot2::aes(x = wt, y = mpg, colour = factor(gear))) +

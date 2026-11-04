@@ -126,7 +126,7 @@ plot_ts_quants <- function(df,
   }
 
   if (is.null(use_theme)) {
-    p <- p + theme_default()
+    p <- p + .theme_default()
   } else {
     p <- p + use_theme()
   }
@@ -392,7 +392,7 @@ plot_LifeHistory <- function(x,
     scale_color_brewer(palette=colpalette)
 
   if (is.null(use_theme)) {
-    p <- p + theme_default()
+    p <- p + .theme_default()
   } else {
     p <- p + use_theme()
   }

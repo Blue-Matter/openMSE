@@ -1,9 +1,9 @@
-# modified from theme_pbs in gfplot!!
-
 #' A ggplot2 theme
 #'
 #' A simple theme for ggplot2 that loosely resembles nicely themed plots from
 #' base graphics.
+#'
+#' This function is deprecated.
 #'
 #' @param base_size Base font size.
 #' @param base_family Base font family.
@@ -18,7 +18,14 @@
 #'
 #' @export
 theme_default <- function(base_size = 11, base_family = "", text_col = "grey20",
-                      panel_border_col = "grey70") {
+                          panel_border_col = "grey70") {
+  lifecycle::deprecate_warn("2.0.0", "theme_default()")
+  .theme_default(base_size, base_family, text_col, panel_border_col)
+}
+
+# Modified from theme_pbs() in gfplot
+.theme_default <- function(base_size = 11, base_family = "", text_col = "grey20",
+                           panel_border_col = "grey70") {
   half_line <- base_size / 2
   theme_light(base_size = base_size, base_family = "") +
     theme(

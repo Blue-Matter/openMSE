@@ -108,7 +108,7 @@ plot_at_Age <- function(x,
     p <- p +guides(linetype='none')
 
   if (is.null(use_theme)) {
-    p <- p + theme_default()
+    p <- p + .theme_default()
   } else {
     p <- p + use_theme()
   }

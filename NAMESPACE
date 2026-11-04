@@ -28,7 +28,6 @@ S3method(get_ts,MMSE)
 S3method(get_ts,MSE)
 S3method(get_ts,list)
 S3method(get_ts,multiHist)
-export(demo)
 export(get_Assess_Estimates)
 export(get_Biomass)
 export(get_Biomass_at_Age)
@@ -64,22 +63,8 @@ export(plot_TS)
 export(plot_Weight)
 export(plot_at_Age)
 export(theme_default)
-export(userguide)
 export(valid_at_age_ts_variables)
 export(valid_ts_variables)
-importFrom(DLMtool,
-  AvC,
-  Itarget1,
-  matlenlim
-)
-importFrom(MSEtool,
-  Kplot,
-  Pplot,
-  Tplot,
-  runMSE
-)
-importFrom(SAMtool,DDSS_MSY)
-importFrom(crayon,blue)
 importFrom(dplyr,
   "%>%",
   all_of,
