@@ -3,10 +3,11 @@
 .onAttach <- function(libname, pkgname) {
   attached <- .AttachCore()
   if (isTRUE(getOption("openMSE.quiet"))) return(invisible())
-  packageStartupMessage(paste(c(.AttachMessage(attached$pkgs),
-                                .ConflictMessage(),
-                                attached$banner),
-                              collapse = "\n"))
+  sections <- Filter(length, list(.AttachMessage(attached$pkgs),
+                                  .ConflictMessage(),
+                                  attached$banner))
+  packageStartupMessage(paste(vapply(sections, paste, character(1), collapse = "\n"),
+                              collapse = "\n\n"))
 }
 
 # Attach core packages quietly; capture the MSEtool banner for printing last
