@@ -18,13 +18,12 @@ core packages of the [openMSE](https://openMSE.com) collection, and
 
 ## openMSE 2.0
 
-`openMSE` 2.0 is a major release built on `MSEtool` 4.0 and `DLMtool`
-7.0. `MSEtool` 4.0 introduces a modular operating model structure, with
-stock, fleet, observation, and implementation components defined as
-independent objects, and a closed-loop MSE workflow based on `om`,
-`hist`, and `mse` objects. The [technical
-documentation](https://docs.openMSE.com) covers this workflow with
-worked examples.
+`openMSE` 2.0 is a major release built on `MSEtool` 4.0. It introduces a
+modular operating model structure, with stock, fleet, observation, and
+implementation components defined as independent objects, and a
+closed-loop MSE workflow based on `om`, `hist`, and `mse` objects. The
+[technical documentation](https://docs.openMSE.com) covers this workflow
+with worked examples.
 
 Functions in `openMSE` that work only with `Hist` and `MSE` objects are
 deprecated. See [NEWS](https://openmse.openmse.com/news/) for details.
@@ -81,3 +80,12 @@ Hide the startup message with `options(openMSE.quiet = TRUE)`.
 - Function references for [MSEtool](https://msetool.openmse.com),
   [DLMtool](https://dlmtool.openmse.com), and
   [SAMtool](https://samtool.openmse.com)
+
+## About
+
+<a href="https://bluematterscience.com"><img src="man/figures/bluematter.png" align="right" height="70" alt="Blue Matter Science" /></a>
+The `openMSE` packages are developed and maintained by [Blue Matter
+Science](https://bluematterscience.com), a consultancy that provides
+quantitative fisheries science, stock assessment and management strategy
+evaluation (MSE) services. Blue Matter also develops
+[Slick](https://slick.bluematterscience.com/).
