@@ -1,4 +1,4 @@
-## `openMSE` 2.0.0
+# `openMSE` 2.0.0
 Major release. Requires R 4.4.0, `MSEtool` 4.0.0, and `DLMtool` 7.0.0 or later. 
 
 `MSEtool`, `DLMtool`, and `SAMtool` are now imported and attached by `library(openMSE)`, which prints a single
@@ -17,10 +17,10 @@ are deprecated. They work only with legacy `Hist` and `MSE` objects; use the `Pl
 extractors (`SBiomass()`, `Landings()`, etc.) in `MSEtool` for `hist` and `mse` objects. `theme_default()` is
 also deprecated.
 
-## `openMSE` 1.0.1
-Added functions for generating dataframes from `Hist` and `MSE` objects, and plotting time series such as 
+# `openMSE` 1.0.1
+dded functions for generating dataframes from `Hist` and `MSE` objects, and plotting time series such as 
 biomass, landings, removals, etc. See https://openmse.openmse.com/ for details.
 
-## `openMSE` 1.0.0
+# `openMSE` 1.0.0
 `openMSE` has been released on CRAN!
 
