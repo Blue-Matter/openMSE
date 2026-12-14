@@ -47,23 +47,17 @@ details.
 
 ## Installation
 
-Install the released version from [CRAN](https://CRAN.R-project.org):
+Install `openMSE` from [CRAN](https://CRAN.R-project.org):
 
 ``` r
 install.packages("openMSE")
-```
-
-Or the development version from GitHub:
-
-``` r
-# install.packages("pak")
-pak::pak("Blue-Matter/openMSE")
 ```
 
 ## Usage
 
 ``` r
 library(openMSE)
+myMSE <- runMSE()
 ```
 
 `library(openMSE)` attaches `MSEtool`, `DLMtool`, and `SAMtool`, and
