@@ -1,8 +1,7 @@
 utils::globalVariables(c("Class", "Fleet", "Lower", 'MP', 'Median',
                          'Model', 'Period', 'Upper', 'Value', 'Variable',
                          'Year', 'alpha', 'colpalette', '.',
-                         'value', 'variable', 'st', 'Sim', 'Age', 'Stock',
-                         'At_Age_TS_Variables', 'TS_Variables'
+                         'value', 'variable', 'st', 'Sim', 'Age', 'Stock'
                          ))
 
 
