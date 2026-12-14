@@ -83,9 +83,8 @@ Hide the startup message with `options(openMSE.quiet = TRUE)`.
 
 ## About
 
-<a href="https://bluematterscience.com"><img src="man/figures/bluematter.png" align="right" height="70" alt="Blue Matter Science" /></a>
+<a href="https://www.bluematterscience.com/"><img src="man/figures/bluematter.png" align="right" height="70" alt="Blue Matter Science" /></a>
 The `openMSE` packages are developed and maintained by [Blue Matter
-Science](https://bluematterscience.com), a consultancy that provides
-quantitative fisheries science, stock assessment and management strategy
-evaluation (MSE) services. Blue Matter also develops
-[Slick](https://slick.bluematterscience.com/).
+Science](https://www.bluematterscience.com/), a consultancy that
+provides quantitative fisheries science, stock assessment and management
+strategy evaluation (MSE) services.
