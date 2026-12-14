@@ -1,10 +1,10 @@
 ## `openMSE` 2.0.0
-Major release. Requires R 4.4.0, `MSEtool` 4.0.0, and `DLMtool` 7.0.0 or later. Added quick-reference cheatsheets at https://openmse.openmse.com/.
+Major release. Requires R 4.4.0, `MSEtool` 4.0.0, and `DLMtool` 7.0.0 or later. 
 
 `MSEtool`, `DLMtool`, and `SAMtool` are now imported and attached by `library(openMSE)`, which prints a single
 startup message listing the attached packages and any conflicts. Set `options(openMSE.quiet = TRUE)` to hide it.
 
-Removed `demo()` and `userguide()` (use `SAMtool::userguide()`). The `TS_Variables` and `At_Age_TS_Variables`
+Removed `demo()` and `userguide()`. The `TS_Variables` and `At_Age_TS_Variables`
 data objects are no longer exported.
 
 Removed the unit conversion and scaling functions (`lb2kg()`, `kg2lb()`, `inch2mm()`, `mm2inch()`, etc.);

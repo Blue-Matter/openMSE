@@ -26,7 +26,9 @@ closed-loop MSE workflow based on `om`, `hist`, and `mse` objects. The
 with worked examples.
 
 Functions in `openMSE` that work only with `Hist` and `MSE` objects are
-deprecated. See [NEWS](https://openmse.openmse.com/news/) for details.
+deprecated. See
+[NEWS](https://github.com/Blue-Matter/openMSE/blob/master/NEWS.md) for
+details.
 
 ## Core packages
 
@@ -74,9 +76,7 @@ Hide the startup message with `options(openMSE.quiet = TRUE)`.
   openMSE framework
 - **[docs.openMSE.com](https://docs.openMSE.com)**: technical manual
   with worked examples covering operating model construction,
-  simulation, and MSE analysis
-- **[openmse.openmse.com](https://openmse.openmse.com)**: `openMSE`
-  package website, including quick-reference cheatsheets
+  simulation, and MSE analysis, and quick-reference cheatsheets
 - Function references for [MSEtool](https://msetool.openmse.com),
   [DLMtool](https://dlmtool.openmse.com), and
   [SAMtool](https://samtool.openmse.com)

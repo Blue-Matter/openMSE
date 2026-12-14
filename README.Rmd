@@ -26,7 +26,7 @@ knitr::opts_chunk$set(
 
 `openMSE` 2.0 is a major release built on `MSEtool` 4.0. It introduces a modular operating model structure, with stock, fleet, observation, and implementation components defined as independent objects, and a closed-loop MSE workflow based on `om`, `hist`, and `mse` objects. The [technical documentation](https://docs.openMSE.com) covers this workflow with worked examples.
 
-Functions in `openMSE` that work only with `Hist` and `MSE` objects are deprecated. See [NEWS](https://openmse.openmse.com/news/) for details.
+Functions in `openMSE` that work only with `Hist` and `MSE` objects are deprecated. See [NEWS](https://github.com/Blue-Matter/openMSE/blob/master/NEWS.md) for details.
 
 ## Core packages
 
@@ -53,6 +53,7 @@ pak::pak("Blue-Matter/openMSE")
 
 ```{r, eval = FALSE}
 library(openMSE)
+myMSE <- runMSE()
 ```
 
 `library(openMSE)` attaches `MSEtool`, `DLMtool`, and `SAMtool`, and reports any functions that mask functions in other attached packages. Hide the startup message with `options(openMSE.quiet = TRUE)`.
@@ -60,8 +61,7 @@ library(openMSE)
 ## Documentation
 
 - **[openMSE.com](https://openMSE.com)**: general information about the openMSE framework
-- **[docs.openMSE.com](https://docs.openMSE.com)**: technical manual with worked examples covering operating model construction, simulation, and MSE analysis
-- **[openmse.openmse.com](https://openmse.openmse.com)**: `openMSE` package website, including quick-reference cheatsheets
+- **[docs.openMSE.com](https://docs.openMSE.com)**: technical manual with worked examples covering operating model construction, simulation, and MSE analysis, and quick-reference cheatsheets
 - Function references for [MSEtool](https://msetool.openmse.com), [DLMtool](https://dlmtool.openmse.com), and [SAMtool](https://samtool.openmse.com)
 
 ## About
