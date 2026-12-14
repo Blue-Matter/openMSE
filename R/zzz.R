@@ -63,3 +63,10 @@
   out <- do.call(rbind, rows)
   if (is.null(out)) data.frame(pkg = character(), name = character(), masked = character()) else out
 }
+
+# Core packages are attached in .onAttach; reference them so R CMD check sees the Imports used
+.UseCoreImports <- function() {
+  MSEtool::runMSE
+  DLMtool::AvC
+  SAMtool::SCA
+}
